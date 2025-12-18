@@ -1,0 +1,115 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# FVM Version Cache
+.fvm/
+
+# iOS specific additions
+ios/Podfile.lock
+ios/Pods/
+ios/Runner.xcworkspace/xcuserdata/
+ios/Runner.xcworkspace/xcshareddata/
+ios/Runner.xcodeproj/xcuserdata/
+ios/Runner.xcodeproj/project.xcworkspace/xcuserdata/
+ios/build/
+ios/DerivedData/
+ios/.generated/
+ios/Flutter/ephemeral/
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Generated.xcconfig
+
+# macOS specific iOS files
+macos/Podfile.lock
+macos/Pods/
+macos/Runner.xcworkspace/xcuserdata/
+macos/Runner.xcodeproj/xcuserdata/
+macos/Flutter/ephemeral/
+
+# Build directories
+build/ios/
+build/macos/
+build/native_assets/
+
+# Android NDK/CMake build files - Agregar estas líneas
+android/app/.cxx/
+android/.gradle/
+android/gradle/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/cmake_install.cmake
+**/Makefile
+**/build.ninja
+**/*.ninja
+**/*.bin
+**/*.o
+**/*.so
+**/*.a
+**/*.cmake
+**/*.txt.user*
+**/.ninja_deps
+**/.ninja_log
+
+# Archivos específicos de compilación Android
+android/app/src/main/jniLibs/
+android/local.properties
+
+# Archivos temporales de desarrollo
+.flutter-plugins-dependencies
+.metadata
+.packages
+pubspec.lock
+
+# Archivos de configuración IDE adicionales
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# Archivos de logs y debug
+**/*.log
+flutter_*.log
+daemon_*.log
